@@ -29,4 +29,4 @@ An interactive Power BI dashboard designed to analyze hospital and patient perfo
 ## Tools Used
 - **Power BI Desktop** (Data Modeling, DAX Measures, Interactive Visualization)
 
-- ![Healthcare Analysis Dashboard](HealthCare_Cleaned_page-0001.jpg)
+
